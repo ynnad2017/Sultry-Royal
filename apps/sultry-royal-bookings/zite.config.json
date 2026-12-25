@@ -1,0 +1,38 @@
+{
+  "id": "dvc5hd1lfz",
+  "accessMode": "internal",
+  "seoSettings": {
+    "title": "Sultry Royal",
+    "description": "I bring a powerful, 182 cm athletic frame, a sharp mind, and a completely uninhibited approach to intimacy. I am here for the gentleman who wants a real, passionate connection where boundaries blur and inhibitions melt away.",
+    "thumbnailUrl": "https://images.fillout.com/orgid-829516/flowpublicid-dvc5hd1lfz/widgetid-default/vaQheQufpEwTyhkWp2VqJ8/IMG_5632.jpeg",
+    "faviconUrl": "https://images.fillout.com/orgid-829516/flowpublicid-dvc5hd1lfz/widgetid-default/rvbByj2hHwdbyDnieA7kJZ/IMG_7934.jpeg"
+  },
+  "pwaSettings": {
+    "enabled": true,
+    "title": "SR",
+    "appIconUrl": "https://images.fillout.com/orgid-829516/flowpublicid-dvc5hd1lfz/pwa/6065a6d4ee03cd8b/source-5be82aea44d6ee34f060a66bdce212d9.png",
+    "icons": {
+      "icon192Url": "https://images.fillout.com/orgid-829516/flowpublicid-dvc5hd1lfz/pwa/6065a6d4ee03cd8b/icon-192.png",
+      "icon512Url": "https://images.fillout.com/orgid-829516/flowpublicid-dvc5hd1lfz/pwa/6065a6d4ee03cd8b/icon-512.png",
+      "appleTouchIconUrl": "https://images.fillout.com/orgid-829516/flowpublicid-dvc5hd1lfz/pwa/6065a6d4ee03cd8b/apple-touch-icon.png",
+      "favicon32Url": "https://images.fillout.com/orgid-829516/flowpublicid-dvc5hd1lfz/pwa/6065a6d4ee03cd8b/favicon-32.png"
+    },
+    "backgroundColor": "#000000"
+  },
+  "authentication": {
+    "signup": "open",
+    "authenticationMethods": {
+      "emailSignIn": true,
+      "googleSignIn": true,
+      "sso": false
+    }
+  },
+  "envVars": {
+    "ZITE_SULTRY_ROYAL": {},
+    "ZITE_TWILIO_SID": {},
+    "ZITE_TWILIO_TOKEN": {},
+    "ZITE_TWILIO_WHATSAPP_FROM": {
+      "description": "Your Twilio WhatsApp sender number, e.g. +14155238886"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "project": {
+    "name": "Massage Booking",
+    "basePublicIdentifier": "36be6f2854312bbe"
+  },
+  "integrations": {
+    "github": {
+      "type": "github",
+      "connectionId": "svc_550137"
+    }
+  },
+  "runtime": "start"
+}

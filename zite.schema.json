@@ -1,0 +1,449 @@
+{
+  "tables": [
+    {
+      "id": "tmWj4csQAK3",
+      "sdkName": "bookings",
+      "name": "Bookings",
+      "primaryFieldId": "fkMiuvgwqTs",
+      "fields": [
+        {
+          "id": "fkMiuvgwqTs",
+          "sdkName": "clientName",
+          "definition": {
+            "name": "Client Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fwF33gTSWWU",
+          "sdkName": "phoneNumber",
+          "definition": {
+            "name": "Phone Number",
+            "type": "phone_number",
+            "template": {}
+          }
+        },
+        {
+          "id": "fhrVbRPH3CH",
+          "sdkName": "massageType",
+          "definition": {
+            "name": "Massage Type",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "dJZL",
+                  "label": "Swedish Massage — €100",
+                  "color": "purple"
+                },
+                {
+                  "value": "anw7",
+                  "label": "Deep Tissue Massage — €150",
+                  "color": "orange"
+                },
+                {
+                  "value": "3Mqe",
+                  "label": "Swedish Deep Tensions — €180",
+                  "color": "blue"
+                },
+                {
+                  "value": "5ma5",
+                  "label": "Breath Massage — €250",
+                  "color": "gray"
+                },
+                {
+                  "value": "hw2A",
+                  "label": "Massage Extra — €50",
+                  "color": "red"
+                },
+                {
+                  "value": "6f1E",
+                  "label": "Family Massage",
+                  "color": "yellow"
+                },
+                {
+                  "value": "sfnp",
+                  "label": "Family Pure Massage",
+                  "color": "green"
+                },
+                {
+                  "value": "twQg",
+                  "label": "Custom",
+                  "color": "pink"
+                },
+                {
+                  "value": "aCJR",
+                  "label": "Candies",
+                  "color": "lime"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "ftPmxwbhYwK",
+          "sdkName": "price",
+          "definition": {
+            "name": "Price",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2,
+              "currencySymbol": "€"
+            }
+          }
+        },
+        {
+          "id": "fdoeksSSGmm",
+          "sdkName": "status",
+          "definition": {
+            "name": "Status",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "2E9J",
+                  "label": "Upcoming",
+                  "color": "blue"
+                },
+                {
+                  "value": "9wsg",
+                  "label": "Completed",
+                  "color": "green"
+                },
+                {
+                  "value": "5W68",
+                  "label": "Cancelled",
+                  "color": "red"
+                },
+                {
+                  "value": "3hKp",
+                  "label": "No Show",
+                  "color": "orange"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "f8G25kK1hrR",
+          "sdkName": "visitCount",
+          "definition": {
+            "name": "Visit Count",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 1
+            }
+          }
+        },
+        {
+          "id": "f2roUuQQQEZ",
+          "sdkName": "notes",
+          "definition": {
+            "name": "Notes",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fcvShT6r6AE",
+          "sdkName": "reminder1DaySent",
+          "definition": {
+            "name": "Reminder 1 Day Sent",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "f8cLB5JSfXs",
+          "sdkName": "reminder3HoursSent",
+          "definition": {
+            "name": "Reminder 3 Hours Sent",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "fjza2vkbhvB",
+          "sdkName": "reminder1HourSent",
+          "definition": {
+            "name": "Reminder 1 Hour Sent",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "fxat5cgsFB4",
+          "sdkName": "createdAt",
+          "definition": {
+            "name": "Created At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fw3pSF7MqVe",
+          "sdkName": "sessionStart",
+          "definition": {
+            "name": "Session Start",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "faZVPuPtBLD",
+          "sdkName": "sessionEnd",
+          "definition": {
+            "name": "Session End",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fdfy66jVJ7s",
+          "sdkName": "paymentMethod",
+          "definition": {
+            "name": "Payment Method",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "3BGz",
+                  "label": "Cash",
+                  "color": "green"
+                },
+                {
+                  "value": "mc2k",
+                  "label": "Credit Card",
+                  "color": "blue"
+                },
+                {
+                  "value": "jnNt",
+                  "label": "Split",
+                  "color": "blue"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fgMr6djZdaV",
+          "sdkName": "durationHours",
+          "definition": {
+            "name": "Duration Hours",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 1
+            }
+          }
+        },
+        {
+          "id": "fe8ajt4VQ7t",
+          "sdkName": "extraService",
+          "definition": {
+            "name": "Extra Service",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2,
+              "currencySymbol": "€"
+            }
+          }
+        },
+        {
+          "id": "f3orEF1yCnr",
+          "sdkName": "importantNotes",
+          "definition": {
+            "name": "Important Notes",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "feTaKQTN3KN",
+          "sdkName": "candiesPrice",
+          "definition": {
+            "name": "Candies Price",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2,
+              "currencySymbol": "€"
+            }
+          }
+        },
+        {
+          "id": "fqaxcSwefK9",
+          "sdkName": "cashAmount",
+          "definition": {
+            "name": "Cash Amount",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2,
+              "currencySymbol": "€"
+            }
+          }
+        },
+        {
+          "id": "fwTnhNenoDC",
+          "sdkName": "cardAmount",
+          "definition": {
+            "name": "Card Amount",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2,
+              "currencySymbol": "€"
+            }
+          }
+        },
+        {
+          "id": "fhk7hxkC5Gv",
+          "sdkName": "bookedPrice",
+          "definition": {
+            "name": "Booked Price",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2,
+              "currencySymbol": "€"
+            }
+          }
+        },
+        {
+          "id": "fmKrj1VkrJ6",
+          "sdkName": "customServiceName",
+          "definition": {
+            "name": "Custom Service Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fjGxN1Fi9M7",
+          "sdkName": "location",
+          "definition": {
+            "name": "Location",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fkZMbkMvzsy",
+          "sdkName": "tips",
+          "definition": {
+            "name": "Tips",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2,
+              "currencySymbol": "€"
+            }
+          }
+        },
+        {
+          "id": "f4RtAvEwae9",
+          "sdkName": "nationality",
+          "definition": {
+            "name": "Nationality",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fx7mQPqbxgG",
+          "sdkName": "candiesName",
+          "definition": {
+            "name": "Candies Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fagDbbZqZJe",
+          "sdkName": "clientRating",
+          "definition": {
+            "name": "Client Rating",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "thiF2mu5hVc",
+      "sdkName": "receipts",
+      "name": "Receipts",
+      "primaryFieldId": "f3cf5ieuZs9",
+      "fields": [
+        {
+          "id": "f3cf5ieuZs9",
+          "sdkName": "description",
+          "definition": {
+            "name": "Description",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fkUtUExRCVk",
+          "sdkName": "receiptDate",
+          "definition": {
+            "name": "Receipt Date",
+            "type": "date",
+            "template": {
+              "dateFormat": "local"
+            }
+          }
+        },
+        {
+          "id": "f5Ep2kVEHMf",
+          "sdkName": "photo",
+          "definition": {
+            "name": "Photo",
+            "type": "attachments",
+            "template": {}
+          }
+        },
+        {
+          "id": "f7Pt3L21KLh",
+          "sdkName": "amount",
+          "definition": {
+            "name": "Amount",
+            "type": "currency",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2,
+              "currencySymbol": "€"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
